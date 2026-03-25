@@ -1,0 +1,324 @@
+{
+  "artist": "Shiva",
+  "albums": [
+    {
+      "id": 1,
+      "title": "Persona",
+      "releaseDate": "2017-10-13",
+      "year": 2017,
+      "cover": "images/persona.jpg",
+      "songs": [
+        "Intro",
+        "Donna",
+        "Ricordi",
+        "Solitudine",
+        "Speranza",
+        "Paura",
+        "Verità",
+        "Fine",
+        "Outro"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "La Pura Follia",
+      "releaseDate": "2019-03-01",
+      "year": 2019,
+      "cover": "images/la-pura-follia.jpg",
+      "songs": [
+        "Intro",
+        "La Pura Follia",
+        "Sangue",
+        "Notte",
+        "Fuoco",
+        "Vuoto",
+        "Lotta",
+        "Pace",
+        "Libertà",
+        "Outro"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "HVGA",
+      "releaseDate": "2020-11-20",
+      "year": 2020,
+      "cover": "images/hvga.jpg",
+      "songs": [
+        "Intro",
+        "Hvga",
+        "Fango",
+        "Ombre",
+        "Grida",
+        "Vortice",
+        "Dolore",
+        "Rinascita",
+        "Visione",
+        "Apocalisse",
+        "Outro"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Veramente Fortuna",
+      "releaseDate": "2021-06-18",
+      "year": 2021,
+      "cover": "images/veramente-fortuna.jpg",
+      "songs": [
+        "Intro",
+        "Fortuna",
+        "Tempeste",
+        "Cenere",
+        "Illuminazione",
+        "Caos",
+        "Memoria",
+        "Trasformazione",
+        "Eternità",
+        "Eden",
+        "Outro"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Madrelingua",
+      "releaseDate": "2022-09-16",
+      "year": 2022,
+      "cover": "images/madrelingua.jpg",
+      "songs": [
+        "Intro",
+        "Madrelingua",
+        "Radici",
+        "Sangue Blu",
+        "Sussurri",
+        "Sorgente",
+        "Melodia",
+        "Echi",
+        "Silenzio",
+        "Ritorno",
+        "Outro"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Luca Proton",
+      "releaseDate": "2023-05-12",
+      "year": 2023,
+      "cover": "images/luca-proton.jpg",
+      "songs": [
+        "Intro",
+        "Luca Proton",
+        "Particelle",
+        "Realtà",
+        "Energia",
+        "Materia",
+        "Coscienza",
+        "Vibrazioni",
+        "Atomi",
+        "Universo",
+        "Outro"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "K.I.D.S.",
+      "releaseDate": "2024-03-08",
+      "year": 2024,
+      "cover": "images/kids.jpg",
+      "songs": [
+        "Intro",
+        "K.I.D.S.",
+        "Infanzia",
+        "Innocenza",
+        "Ritorni",
+        "Memorie",
+        "Gioco",
+        "Speranza",
+        "Crescita",
+        "Riflessioni",
+        "Outro"
+      ]
+    }
+  ],
+  "singles": [
+    {
+      "id": 1,
+      "title": "Barbari",
+      "releaseDate": "2016-11-04",
+      "year": 2016,
+      "cover": "images/barbari.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Haterz",
+      "releaseDate": "2017-03-17",
+      "year": 2017,
+      "cover": "images/haterz.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Mwah",
+      "releaseDate": "2018-02-09",
+      "year": 2018,
+      "cover": "images/mwah.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Scena Nera",
+      "releaseDate": "2019-09-20",
+      "year": 2019,
+      "cover": "images/scena-nera.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Fuoco Amico",
+      "releaseDate": "2020-05-15",
+      "year": 2020,
+      "cover": "images/fuoco-amico.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Nemesi",
+      "releaseDate": "2021-02-26",
+      "year": 2021,
+      "cover": "images/nemesi.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Antitesi",
+      "releaseDate": "2021-12-03",
+      "year": 2021,
+      "cover": "images/antitesi.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Geometria Sacra",
+      "releaseDate": "2022-07-08",
+      "year": 2022,
+      "cover": "images/geometria-sacra.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Nuovo Ordine",
+      "releaseDate": "2023-01-20",
+      "year": 2023,
+      "cover": "images/nuovo-ordine.jpg"
+    },
+    {
+      "id": 10,
+      "title": "Paradosso",
+      "releaseDate": "2024-06-14",
+      "year": 2024,
+      "cover": "images/paradosso.jpg"
+    }
+  ],
+  "features": [
+    {
+      "id": 1,
+      "title": "Vendetta",
+      "artist": "Gué Pequeno",
+      "releaseDate": "2017-05-12",
+      "year": 2017,
+      "cover": "images/feature-vendetta.jpg",
+      "featuredWith": "Shiva, Rkomi"
+    },
+    {
+      "id": 2,
+      "title": "Strappami Il Cuore",
+      "artist": "Gué Pequeno",
+      "releaseDate": "2018-11-09",
+      "year": 2018,
+      "cover": "images/feature-strappami.jpg",
+      "featuredWith": "Shiva"
+    },
+    {
+      "id": 3,
+      "title": "Niente Di Male",
+      "artist": "Sfera Ebbasta",
+      "releaseDate": "2019-04-05",
+      "year": 2019,
+      "cover": "images/feature-niente.jpg",
+      "featuredWith": "Shiva"
+    },
+    {
+      "id": 4,
+      "title": "Costanza",
+      "artist": "Noisey Series",
+      "releaseDate": "2019-09-27",
+      "year": 2019,
+      "cover": "images/feature-costanza.jpg",
+      "featuredWith": "Shiva, Rkomi, Capo"
+    },
+    {
+      "id": 5,
+      "title": "Balene",
+      "artist": "Gué Pequeno",
+      "releaseDate": "2020-02-21",
+      "year": 2020,
+      "cover": "images/feature-balene.jpg",
+      "featuredWith": "Shiva, Rkomi"
+    },
+    {
+      "id": 6,
+      "title": "Merciless",
+      "artist": "Marracash",
+      "releaseDate": "2020-06-19",
+      "year": 2020,
+      "cover": "images/feature-merciless.jpg",
+      "featuredWith": "Shiva, Tedua"
+    },
+    {
+      "id": 7,
+      "title": "Problema Di Cuore",
+      "artist": "Shade",
+      "releaseDate": "2021-03-12",
+      "year": 2021,
+      "cover": "images/feature-problema.jpg",
+      "featuredWith": "Shiva"
+    },
+    {
+      "id": 8,
+      "title": "Criminali Della Strada",
+      "artist": "Gué Pequeno",
+      "releaseDate": "2021-11-05",
+      "year": 2021,
+      "cover": "images/feature-criminali.jpg",
+      "featuredWith": "Shiva, Rkomi, Capo"
+    },
+    {
+      "id": 9,
+      "title": "Sangue Blu",
+      "artist": "Tedua",
+      "releaseDate": "2022-04-29",
+      "year": 2022,
+      "cover": "images/feature-sangue.jpg",
+      "featuredWith": "Shiva"
+    },
+    {
+      "id": 10,
+      "title": "Ascensione",
+      "artist": "Vegas Jones",
+      "releaseDate": "2023-08-11",
+      "year": 2023,
+      "cover": "images/feature-ascensione.jpg",
+      "featuredWith": "Shiva, MadMan"
+    },
+    {
+      "id": 11,
+      "title": "Sincretismo",
+      "artist": "Gué Pequeno",
+      "releaseDate": "2024-01-19",
+      "year": 2024,
+      "cover": "images/feature-sincretismo.jpg",
+      "featuredWith": "Shiva, Rkomi"
+    },
+    {
+      "id": 12,
+      "title": "Infinite",
+      "artist": "Nitro",
+      "releaseDate": "2024-07-26",
+      "year": 2024,
+      "cover": "images/feature-infinite.jpg",
+      "featuredWith": "Shiva"
+    }
+  ]
+}
